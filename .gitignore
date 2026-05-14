@@ -43,3 +43,7 @@ Thumbs.db
 
 # Downloaded binary cache (user-local, not repo-tracked)
 *.tmp
+
+# Tooling
+.claude/
+.claude-flow/
